@@ -201,6 +201,7 @@ describe("inline ingestion", () => {
     const ingest = await load<typeof import("../src/lib/ingest.js")>("../src/lib/ingest.js");
     // The fake db of this module graph: markIngestFailed goes through its query().
     const db = (await import("../src/lib/db.js")) as unknown as typeof import("./helpers/fakeDb.js");
+    db.query.mockClear();
     const failedWith = () =>
       db.query.mock.calls.filter(([sql]) => sql.includes("SET status = 'failed'")).map(([, params]) => params);
     return { aiPost, ingest, failedWith };
