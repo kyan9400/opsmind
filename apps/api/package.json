@@ -25,7 +25,7 @@
     "bcryptjs": "^2.4.3",
     "bullmq": "^5.34.0",
     "cors": "^2.8.5",
-    "csv-parse": "^6.1.0",
+    "csv-parse": "^7.0.2",
     "dejavu-fonts-ttf": "^2.37.3",
     "exceljs": "^4.4.0",
     "express": "^5.1.0",
@@ -37,7 +37,7 @@
     "pdfkit": "^0.17.2",
     "pg": "^8.13.1",
     "pino-http": "^10.4.0",
-    "zod": "^3.24.1"
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@types/bcryptjs": "^2.4.6",
@@ -53,5 +53,12 @@
     "tsx": "^4.19.2",
     "typescript": "^5.7.3",
     "vitest": "^4.1.12"
+  },
+  "overrides": {
+    "glob@10": "14.0.6",
+    "minimatch@9": "11.0.13",
+    "uuid@8": "11.1.1",
+    "unzipper@0.10": "0.12.5",
+    "semver@7": "7.8.6"
   }
 }
