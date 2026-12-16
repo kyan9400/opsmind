@@ -6,7 +6,7 @@
   "image": "mcr.microsoft.com/devcontainers/base:ubuntu-24.04",
   "features": {
     // The app runs from its own images, so the container only needs Docker, not Node or Python.
-    "ghcr.io/devcontainers/features/docker-in-docker:2": {}
+    "ghcr.io/devcontainers/features/docker-in-docker:4.1.4": {}
   },
   // Sized for the smallest (2-core / 8 GB) machine on purpose: asking for more would only burn more of
   // the visitor's Codespaces quota.
